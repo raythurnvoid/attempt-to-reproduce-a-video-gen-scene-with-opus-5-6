@@ -1,0 +1,19 @@
+sound                                    cue  picture cue minus picture, frames (ms)
+step 1                                   177 undefined   NO MOMENT FOUND
+step 2                                 180.5 undefined   NO MOMENT FOUND
+step 3                                 186.3 undefined   NO MOMENT FOUND
+step 4                                   191 undefined   NO MOMENT FOUND
+star taken                             195.2      195     0.2 (8 ms) ok
+clap 1                                   276      276     0.0 (0 ms) ok
+clap 2                                   284      284     0.0 (0 ms) ok
+clap 3                                   291      291     0.0 (0 ms) ok
+clap 4                                   299      299     0.0 (0 ms) ok
+lights go on (star chord)              243.9      241     2.9 (116 ms) ok
+camera pull, loudest and fastest        95.1       93     2.1 (84 ms) ok
+camera pull starts                      86.5       85     1.5 (60 ms) ok
+Mum breathes in                         59.2       61    -1.8 (-72 ms) ok
+Boy breathes in                         60.5       62    -1.5 (-60 ms) ok
+Mum laughs                             257.8      258    -0.2 (-8 ms) ok
+Boy laughs                             262.6      259     3.6 (144 ms) CHECK
+Dad laughs                             262.2      258     4.2 (168 ms) CHECK
+penguin laughs                         270.2      270     0.2 (8 ms) ok

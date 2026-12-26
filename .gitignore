@@ -1,0 +1,11 @@
+*.blend*
+*.mp4
+*.wav
+*.npz
+*.pyc
+__pycache__/
+*.zip
+.env*
+node_modules/
+/boy/run/
+/projects/v05/sound/gains.json

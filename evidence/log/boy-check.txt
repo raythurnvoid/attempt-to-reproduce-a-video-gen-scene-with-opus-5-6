@@ -1,0 +1,22 @@
+00:00.984  blend            | Read blend: "boy\boy-head.blend"
+00:01.187  blend            | Read blend: "boy\scene\a2w\film.blend"
+FILE boy/boy-head.blend | points 1160 | four-sided 1106 of 1136 | changes ['SUBSURF'] | shapes ['Basis', 'up', 'oh', 'shut', 'smile', 'onset', 'laugh', 'lid_way']
+IMAGES ['Boy scalp'] | linked files 0
+POSE up moves 9255 of 18218 points, most 8.1 mm
+POSE oh moves 9277 of 18218 points, most 11.3 mm
+POSE shut moves 9381 of 18218 points, most 23.3 mm
+POSE smile moves 9725 of 18218 points, most 22.2 mm
+POSE onset moves 9736 of 18218 points, most 35.0 mm
+POSE laugh moves 9949 of 18218 points, most 39.3 mm
+FILE a2w/film.blend | points 1160 | four-sided 1106 of 1136 | changes ['ARMATURE', 'SUBSURF'] | shapes ['Basis', 'up', 'oh', 'shut', 'smile', 'onset', 'laugh', 'lid_way']
+IMAGES ['Boy scalp', 'Child drawing', 'Orange', 'Stripes'] | linked files 0
+POSE up moves 9353 of 18218 points, most 8.6 mm
+POSE oh moves 9385 of 18218 points, most 11.9 mm
+POSE shut moves 9465 of 18218 points, most 24.6 mm
+POSE smile moves 9789 of 18218 points, most 23.4 mm
+POSE onset moves 9773 of 18218 points, most 37.0 mm
+POSE laugh moves 10010 of 18218 points, most 41.5 mm
+RESULT pass
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit

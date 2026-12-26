@@ -1,0 +1,128 @@
+{
+ "note": "The raw takes. Used in sound r7: all but narrator-G03, narrator-14 and narrator-H00 (these three were used in older versions). node make-takes.mjs voice/recipes.json <out folder> 4",
+ "takes": [
+  {
+   "name": "narrator-G07",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro, leggermente acuto. Parla sorridendo, vicino al microfono, con allegria e simpatia, ritmo svelto e una melodia viva. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 677,
+   "heat": 0.8,
+   "text": "La gioia si presenta. Uh! Ehi! Qui ci vuole una pausa. Anche a Natale!"
+  },
+  {
+   "name": "narrator-G03",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro, leggermente acuto. Parla sorridendo, vicino al microfono, con allegria e simpatia, ritmo svelto e una melodia viva. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 1039,
+   "heat": 0.7,
+   "text": "La gioia si presenta. Uh! Ehi! Qui ci vuole una pausa. Anche a Natale."
+  },
+  {
+   "name": "narrator-I00",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro, di altezza media. Parla a bassa voce ma allegro, sorridendo, molto vicino al microfono, tranquillo e intimo, con un po' di fiato e una melodia viva. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 677,
+   "heat": 0.8,
+   "text": "La gioia si presenta. Uh! Ehi! Qui ci vuole una pausa. Anche a Natale."
+  },
+  {
+   "name": "narrator-14",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro, leggermente acuto. Parla sorridendo, vicino al microfono, con allegria e simpatia, ritmo svelto e una melodia viva. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 677,
+   "heat": 0.6,
+   "text": "La gioia si presenta. Uh! Ehi! qui ci vuole una pausa. E anche a Natale..."
+  },
+  {
+   "name": "narrator-H00",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro. Parla sorridendo, molto vicino al microfono, rilassato e confidenziale, come a un amico, con una melodia morbida. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 677,
+   "heat": 0.8,
+   "text": "La gioia si presenta. Uh! Ehi! Qui ci vuole una pausa. Anche a Natale."
+  },
+  {
+   "name": "mum-2",
+   "model": "design",
+   "voice": "A young woman who cannot stop giggling. Real, spontaneous, breathy laughter, light and warm, with little gasps for air between the giggles. She does not speak words, she only laughs.",
+   "seed": 302,
+   "heat": 1,
+   "text": "Heheheh, hihihihi!"
+  },
+  {
+   "name": "dad-2",
+   "model": "design",
+   "voice": "A man in his forties with a deep warm voice who chuckles softly and happily from the chest, relaxed, breathy, amused laughter, no words.",
+   "seed": 302,
+   "heat": 1,
+   "text": "Ahahah, eheheh..."
+  },
+  {
+   "name": "bird-5",
+   "model": "design",
+   "voice": "A tiny cartoon penguin with a very high, squeaky, nasal, wobbly voice. It chatters and babbles extremely fast in nonsense syllables, cute, excited and funny.",
+   "seed": 305,
+   "heat": 1,
+   "text": "Quaquaquaquà! Ki-ki-ki-ki!"
+  },
+  {
+   "name": "boy-b1",
+   "model": "design",
+   "voice": "A little boy of seven with a high clear voice who giggles softly and happily, playful, breathy, bubbling child laughter, quick and light, no words.",
+   "seed": 317,
+   "heat": 0.9,
+   "text": "Eheheh, ihihih!"
+  },
+  {
+   "name": "mum-b4",
+   "model": "design",
+   "voice": "A young woman with a light warm voice who giggles softly and happily, relaxed, breathy, amused laughter, quick and light, no words.",
+   "seed": 368,
+   "heat": 1,
+   "text": "Eheheh, ihihih."
+  },
+  {
+   "name": "gasp-W02",
+   "model": "design",
+   "voice": "A young woman gasps in sudden surprise. A sharp, quick intake of breath through an open mouth, sucking air in, mostly air with a little high voice, then she holds her breath. No words.",
+   "lang": "en",
+   "seed": 1214,
+   "heat": 0.8,
+   "text": "Hhh-ah!"
+  },
+  {
+   "name": "gasp-W04",
+   "model": "design",
+   "voice": "A young woman gasps in sudden surprise. A sharp, quick intake of breath through an open mouth, sucking air in, mostly air with a little high voice, then she holds her breath. No words.",
+   "lang": "en",
+   "seed": 1228,
+   "heat": 1,
+   "text": "Hhhh!"
+  },
+  {
+   "name": "gasp-M06",
+   "model": "design",
+   "voice": "A grown man gasps in sudden surprise. A sharp, quick, low intake of breath through an open mouth, sucking air in, mostly air with a little rough voice, then he holds his breath. No words.",
+   "lang": "it",
+   "seed": 1242,
+   "heat": 0.9,
+   "text": "Hhh-ah!"
+  },
+  {
+   "name": "narrator-r7c",
+   "model": "design",
+   "voice": "Voce maschile italiana, un uomo di trent'anni con un timbro caldo e chiaro, di altezza media. Parla a bassa voce ma allegro, sorridendo, molto vicino al microfono, tranquillo e intimo, con un po' di fiato e una melodia viva. Dizione italiana perfetta, naturale, mai gridata.",
+   "seed": 677,
+   "heat": 0.8,
+   "text": "La gioia si presenta! Uh! Ehi! Qui ci vuole una pausa. Anche a Natale, ah ah!"
+  },
+  {
+   "name": "dad-3",
+   "model": "design",
+   "voice": "A man in his forties with a deep warm voice who chuckles softly and happily from the chest, relaxed, breathy, amused laughter, no words.",
+   "seed": 303,
+   "heat": 1,
+   "text": "Eheheh, ahahah."
+  }
+ ]
+}

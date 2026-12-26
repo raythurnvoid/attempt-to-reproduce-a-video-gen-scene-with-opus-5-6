@@ -1,0 +1,23 @@
+diff --git a/film/person.py b/film/person.py
+index 35b99e0..dd9ccdd 100644
+--- a/film/person.py
++++ b/film/person.py
+@@ -28,12 +28,12 @@ def skin_material(name, freckles=0.):
+     if freckles:
+         v = n.add('ShaderNodeTexVoronoi', {'Vector': pos, 'Scale': 300., 'Randomness': 1.})
+         r = n.add('ShaderNodeSeparateColor', {'Color': v.outputs['Color']})
+-        do = lambda op, a, c, **kw: n.add('ShaderNodeMath', {0: a, 1: c}, operation=op, **kw).outputs[0]
+-        size = do('ADD', do('MULTIPLY', do('POWER', r.outputs[0], 2.), .34), .20)
+-        dot = do('SUBTRACT', 1., do('DIVIDE', v.outputs['Distance'], size), use_clamp=True)
+-        dot = do('MULTIPLY', do('MULTIPLY', dot, 2.0, use_clamp=True), do('ADD', do('MULTIPLY', r.outputs[2], .7), .3))
+-        here = do('LESS_THAN', r.outputs[1], n.add('ShaderNodeAttribute', attribute_name='freckle').outputs['Fac'])
+-        col = mix(do('MULTIPLY', do('MULTIPLY', dot, here), freckles, use_clamp=True), col, (.60, .40, .32, 1.))
++        m = lambda op, a, c, **kw: n.add('ShaderNodeMath', {0: a, 1: c}, operation=op, **kw).outputs[0]
++        size = m('ADD', m('MULTIPLY', m('POWER', r.outputs[0], 2.), .34), .20)
++        dot = m('SUBTRACT', 1., m('DIVIDE', v.outputs['Distance'], size), use_clamp=True)
++        dot = m('MULTIPLY', m('MULTIPLY', dot, 2.0, use_clamp=True), m('ADD', m('MULTIPLY', r.outputs[2], .7), .3))
++        here = m('LESS_THAN', r.outputs[1], n.add('ShaderNodeAttribute', attribute_name='freckle').outputs['Fac'])
++        col = mix(m('MULTIPLY', m('MULTIPLY', dot, here), freckles, use_clamp=True), col, (.60, .40, .32, 1.))
+     t.links.new(col, b.inputs['Base Color'])
+     t.links.new(n.add('ShaderNodeBump', {'Height': h, 'Strength': .16, 'Distance': .0006}).outputs[0], b.inputs['Normal'])
+     return m

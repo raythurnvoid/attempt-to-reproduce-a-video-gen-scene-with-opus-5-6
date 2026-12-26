@@ -1,0 +1,27 @@
+MEMORY start: now 0.17 GB, highest so far 0.17 GB
+MEMORY opened: now 1.40 GB, highest so far 1.97 GB
+FRAME 0 38.1 s
+MEMORY frame 0: now 3.44 GB, highest so far 5.58 GB
+FRAME 8 37.9 s
+MEMORY frame 8: now 4.24 GB, highest so far 6.36 GB
+FRAME 35 12.4 s
+MEMORY frame 35: now 4.38 GB, highest so far 6.36 GB
+FRAME 53 47.5 s
+MEMORY frame 53: now 5.06 GB, highest so far 6.80 GB
+FRAME 85 30.6 s
+MEMORY frame 85: now 5.91 GB, highest so far 7.68 GB
+FRAME 95 31.4 s
+MEMORY frame 95: now 5.87 GB, highest so far 8.13 GB
+FRAME 120 29.9 s
+MEMORY frame 120: now 5.92 GB, highest so far 8.13 GB
+FRAME 155 30.0 s
+MEMORY frame 155: now 5.75 GB, highest so far 8.16 GB
+FRAME 206 24.3 s
+MEMORY frame 206: now 5.80 GB, highest so far 8.16 GB
+FRAME 250 23.6 s
+MEMORY frame 250: now 6.34 GB, highest so far 8.16 GB
+FRAME 276 30.7 s
+MEMORY frame 276: now 5.72 GB, highest so far 8.33 GB
+FRAME 284 30.4 s
+MEMORY frame 284: now 6.03 GB, highest so far 8.33 GB
+12:42:00 5272 MiB, 90 %

@@ -1,0 +1,89 @@
+TURN v05 so-a2w after 0 s of waiting
+00:00.906  blend            | Read blend: "boy\scene\a2w\film.blend"
+00:01.688  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.578  render           | Saved: 'boy\scene\a2w\251.png'
+00:17.453  render           | Saved: 'boy\scene\a2w\252.png'
+00:25.828  render           | Saved: 'boy\scene\a2w\253.png'
+00:33.219  render           | Saved: 'boy\scene\a2w\254.png'
+00:40.313  render           | Saved: 'boy\scene\a2w\255.png'
+00:47.156  render           | Saved: 'boy\scene\a2w\256.png'
+00:53.578  render           | Saved: 'boy\scene\a2w\257.png'
+00:59.891  render           | Saved: 'boy\scene\a2w\258.png'
+01:05.766  render           | Saved: 'boy\scene\a2w\259.png'
+01:11.516  render           | Saved: 'boy\scene\a2w\260.png'
+01:19.094  render           | Saved: 'boy\scene\a2w\261.png'
+01:25.813  render           | Saved: 'boy\scene\a2w\262.png'
+01:32.656  render           | Saved: 'boy\scene\a2w\263.png'
+01:39.125  render           | Saved: 'boy\scene\a2w\264.png'
+01:45.500  render           | Saved: 'boy\scene\a2w\265.png'
+01:51.750  render           | Saved: 'boy\scene\a2w\266.png'
+01:59.344  render           | Saved: 'boy\scene\a2w\267.png'
+02:06.422  render           | Saved: 'boy\scene\a2w\268.png'
+02:12.969  render           | Saved: 'boy\scene\a2w\269.png'
+02:19.359  render           | Saved: 'boy\scene\a2w\270.png'
+02:26.391  render           | Saved: 'boy\scene\a2w\271.png'
+02:34.125  render           | Saved: 'boy\scene\a2w\272.png'
+02:40.594  render           | Saved: 'boy\scene\a2w\273.png'
+02:47.359  render           | Saved: 'boy\scene\a2w\274.png'
+02:54.031  render           | Saved: 'boy\scene\a2w\275.png'
+03:00.125  render           | Saved: 'boy\scene\a2w\276.png'
+MEMORY start: now 0.17 GB, highest so far 0.17 GB
+MEMORY opened: now 0.43 GB, highest so far 0.46 GB
+DENOISER OPENIMAGEDENOISE on the card
+FRAME 251 8.9 s
+MEMORY frame 251: now 1.04 GB, highest so far 1.55 GB
+FRAME 252 6.9 s
+MEMORY frame 252: now 1.40 GB, highest so far 1.87 GB
+FRAME 253 8.4 s
+MEMORY frame 253: now 1.41 GB, highest so far 1.91 GB
+FRAME 254 7.4 s
+MEMORY frame 254: now 1.44 GB, highest so far 1.96 GB
+FRAME 255 7.1 s
+MEMORY frame 255: now 1.47 GB, highest so far 1.99 GB
+FRAME 256 6.8 s
+MEMORY frame 256: now 1.49 GB, highest so far 2.00 GB
+FRAME 257 6.4 s
+MEMORY frame 257: now 1.50 GB, highest so far 2.01 GB
+FRAME 258 6.3 s
+MEMORY frame 258: now 1.51 GB, highest so far 2.02 GB
+FRAME 259 5.9 s
+MEMORY frame 259: now 1.58 GB, highest so far 2.04 GB
+FRAME 260 5.8 s
+MEMORY frame 260: now 1.53 GB, highest so far 2.05 GB
+FRAME 261 7.6 s
+MEMORY frame 261: now 1.58 GB, highest so far 2.05 GB
+FRAME 262 6.7 s
+MEMORY frame 262: now 1.59 GB, highest so far 2.05 GB
+FRAME 263 6.8 s
+MEMORY frame 263: now 1.60 GB, highest so far 2.06 GB
+FRAME 264 6.5 s
+MEMORY frame 264: now 1.59 GB, highest so far 2.06 GB
+FRAME 265 6.4 s
+MEMORY frame 265: now 1.60 GB, highest so far 2.06 GB
+FRAME 266 6.3 s
+MEMORY frame 266: now 1.60 GB, highest so far 2.06 GB
+FRAME 267 7.6 s
+MEMORY frame 267: now 1.60 GB, highest so far 2.06 GB
+FRAME 268 7.1 s
+MEMORY frame 268: now 1.61 GB, highest so far 2.07 GB
+FRAME 269 6.5 s
+MEMORY frame 269: now 1.60 GB, highest so far 2.07 GB
+FRAME 270 6.4 s
+MEMORY frame 270: now 1.61 GB, highest so far 2.07 GB
+FRAME 271 7.0 s
+MEMORY frame 271: now 1.55 GB, highest so far 2.07 GB
+FRAME 272 7.7 s
+MEMORY frame 272: now 1.61 GB, highest so far 2.08 GB
+FRAME 273 6.5 s
+MEMORY frame 273: now 1.62 GB, highest so far 2.09 GB
+FRAME 274 6.8 s
+MEMORY frame 274: now 1.63 GB, highest so far 2.11 GB
+FRAME 275 6.7 s
+MEMORY frame 275: now 1.65 GB, highest so far 2.11 GB
+FRAME 276 6.1 s
+MEMORY frame 276: now 1.63 GB, highest so far 2.11 GB
+DONE
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit
+TURN v05 so-a2w used 181 s

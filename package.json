@@ -1,0 +1,22 @@
+{
+  "name": "kinder-ad-video-reproduction-with-opus-5-6",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "doctor": "node scripts/doctor.js",
+    "references": "node scripts/references.js",
+    "build": "node scripts/film.js build",
+    "render": "node scripts/film.js render",
+    "mix": "node scripts/film.js mix",
+    "preview": "node scripts/film.js preview",
+    "export": "node scripts/film.js export",
+    "compare": "node scripts/film.js compare",
+    "validate": "node scripts/film.js validate",
+    "smoke": "node scripts/film.js smoke",
+    "test": "node --test scripts/film.test.js"
+  }
+}

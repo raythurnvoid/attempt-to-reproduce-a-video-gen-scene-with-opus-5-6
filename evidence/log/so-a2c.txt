@@ -1,0 +1,14 @@
+TURN v05 so-a2c after 0 s of waiting
+00:00.532  blend            | Read blend: "boy\scene\a2c\film.blend"
+00:00.860  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.329  render           | Saved: 'boy\scene\a2c\053.png'
+MEMORY start: now 0.17 GB, highest so far 0.17 GB
+MEMORY opened: now 0.38 GB, highest so far 0.40 GB
+DENOISER OPENIMAGEDENOISE on the card
+FRAME 53 9.5 s
+MEMORY frame 53: now 0.96 GB, highest so far 1.43 GB
+DONE
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit
+TURN v05 so-a2c used 12 s
