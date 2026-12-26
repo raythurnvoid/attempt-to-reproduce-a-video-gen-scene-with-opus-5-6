@@ -8,7 +8,7 @@ A friend challenged us to take a [Kinder Pinguì commercial](https://www.youtube
 | --- | --- |
 | ![The family laughs as Dad sits tangled in lights with a star on his head.](evidence/original-family.png) | ![Our version of the family, penguin and Dad in the same room.](evidence/blender-family.png) |
 
-Start with [the 12-second comparison (MP4 download, 4.8 MB)](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/v05-early-comparison.mp4). Our early animation plays on top and the original plays below. This preview is silent. The picture above comes from a later version with more detail.
+Start with [the 12-second comparison (MP4 download, 4.8 MB)](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/v05-early-comparison.mp4). Our early animation plays on top and the original plays below. This preview is silent. The picture above comes from a later version with more detail.
 
 ## What did the AI actually do?
 
@@ -18,9 +18,9 @@ We set two rules. The team had to build the 3D shapes from scratch, without trac
 
 ## How close did we get?
 
-The [first rough movie](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/v03-rough.mp4) got all six shots in order. The faces looked stiff, the narrator's pitch sounded wrong and some effects sounded artificial. We spent days adjusting the characters, clothing, light and sound.
+The [first rough movie](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/v03-rough.mp4) got all six shots in order. The faces looked stiff, the narrator's pitch sounded wrong and some effects sounded artificial. We spent days adjusting the characters, clothing, light and sound.
 
-We then made a [full movie with sound](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/v04-withdrawn-cut6.mp4). We withdrew it. When we [checked how the shapes were made](review/v04-audit.md), we found that some scripts placed points along the outlines of the original hair, lips and Christmas tree. Joining those points in 3D still counted as tracing. We should have checked the first character before building the rest of the film.
+We then made a [full movie with sound](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/v04-withdrawn-cut6.mp4). We withdrew it. When we [checked how the shapes were made](review/v04-audit.md), we found that some scripts placed points along the outlines of the original hair, lips and Christmas tree. Joining those points in 3D still counted as tracing. We should have checked the first character before building the rest of the film.
 
 We started over. We kept measurements for the camera and room, built new characters and made the silent comparison above. The people still looked wrong. We picked the boy for one last test because he has to look surprised in close-up and laugh a few seconds later.
 
@@ -48,7 +48,7 @@ The original is on the left again. The middle shows the first design. The right 
 
 The second design showed teeth too early, while the boy was still surprised. Then his eyes and lips closed, his cheeks lifted and he opened his mouth to laugh. That looked closer to the original, though his teeth still formed one white strip.
 
-[Watch the laugh in slow motion](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/laugh-half.mp4). In the video, the first design is on the left, the second is in the middle and the original is on the right. **Watch the top gold button on his shirt.** In the ad, the boy dips and springs up as he laughs. In both attempts the button stays level. We checked the [animation code](boy/old/v05/film/play.py#L619) and found that it held his body in one place. We'd been looking so closely at the face that we missed what the rest of his body was doing.
+[Watch the laugh in slow motion](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/laugh-half.mp4). In the video, the first design is on the left, the second is in the middle and the original is on the right. **Watch the top gold button on his shirt.** In the ad, the boy dips and springs up as he laughs. In both attempts the button stays level. We checked the [animation code](boy/old/v05/film/play.py#L619) and found that it held his body in one place. We'd been looking so closely at the face that we missed what the rest of his body was doing.
 
 ## Why our checks missed it
 
@@ -66,6 +66,6 @@ Next time we'd start with one child and two short scenes. One person would be re
 
 We ran this experiment from December 21 to 26, 2026. It took many rounds of human feedback and several AI assistants. We didn't repeat the experiment with another model leading the work, so this one attempt can't tell us how other models would do.
 
-[Download the editable Blender files (832 MB)](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/blender-scenes.zip) · [See the technical findings](FINDINGS.md) · [Restore the project](RESTORE.md) · [Browse all downloads](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/tag/v0.1.0)
+[Download the editable Blender files (832 MB)](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/blender-scenes.zip) · [See the technical findings](FINDINGS.md) · [Restore the project](RESTORE.md) · [Browse all downloads](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/tag/v0.1.0)
 
 This independent experiment has no affiliation with Kinder or the studio. The original commercial and its characters belong to their respective owners.

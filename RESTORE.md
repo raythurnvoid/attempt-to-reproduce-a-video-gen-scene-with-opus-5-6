@@ -2,16 +2,16 @@
 
 [Read the story of the failed remake](README.md) · [See the tests and open problems](FINDINGS.md)
 
-The [release](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/tag/v0.1.0) keeps large files outside Git. A clone alone contains the source, brief, reviews and selected pictures. No Git LFS client is needed.
+The [release](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/tag/v0.1.0) keeps large files outside Git. A clone alone contains the source, brief, reviews and selected pictures. No Git LFS client is needed.
 
 | File | What it contains |
 | --- | --- |
-| [blender-scenes.zip](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/blender-scenes.zip) | Four editable Blender files. Open `scenes/six-shots-fd1.blend` for the earlier full scene. Open `boy-head.blend`, `boy-look.blend` or `boy-laugh.blend` for the separate later studies. |
-| [sound.zip](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/sound.zip) | Raw and edited voice files, the older w3 mix and separate voice, reactions, music, effects and room tracks. |
-| [evidence.zip](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/evidence.zip) | Twelve full-size renders, a six-shot contact sheet and both sheets of the 26-frame test. |
-| [snapshots.zip](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/snapshots.zip) | The pv1 early preview and fd1 detailed render source trees with historical run records. |
-| [reference.mp4](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/reference.mp4) | The animation-only input for comparison. Keep it outside the build. |
-| Five other MP4s | The [README](README.md) links to the rough and withdrawn movies, the early comparison and the slow laugh. The [normal-speed laugh](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/releases/download/v0.1.0/laugh-normal.mp4) repeats four times. |
+| [blender-scenes.zip](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/blender-scenes.zip) | Four editable Blender files. Open `scenes/six-shots-fd1.blend` for the earlier full scene. Open `boy-head.blend`, `boy-look.blend` or `boy-laugh.blend` for the separate later studies. |
+| [sound.zip](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/sound.zip) | Raw and edited voice files, the older w3 mix and separate voice, reactions, music, effects and room tracks. |
+| [evidence.zip](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/evidence.zip) | Twelve full-size renders, a six-shot contact sheet and both sheets of the 26-frame test. |
+| [snapshots.zip](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/snapshots.zip) | The pv1 early preview and fd1 detailed render source trees with historical run records. |
+| [reference.mp4](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/reference.mp4) | The animation-only input for comparison. Keep it outside the build. |
+| Five other MP4s | The [README](README.md) links to the rough and withdrawn movies, the early comparison and the slow laugh. The [normal-speed laugh](https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6/releases/download/v0.1.0/laugh-normal.mp4) repeats four times. |
 
 **Which version to edit?** For the newest code use the [film source](projects/v05/film). The last edit changes when the mouths open. The team called this version h37 plus e152. The early video used an older version called h18 with less hair. The full Blender file named FD1 comes from a separate test that produced 12 detailed pictures. Its cameras switch at 0, 18, 53, 85, 206 and 251. We removed local machine paths from release copies. The archived reports refer to the original working folders. They record what happened, and some temporary files and commands they name are no longer part of this package.
 
@@ -22,11 +22,11 @@ The [release](https://github.com/raythurnvoid/opus-5-6-blender-benchmark/release
 Use Windows x64, PowerShell, Git, the GitHub CLI, Vite Plus with Node 22 or newer, pnpm, FFmpeg and ffprobe. Use a fresh folder. The commands keep all generated files beside the clone. The render scripts use Windows memory counters and NVIDIA OptiX.
 
 ```powershell
-git clone https://github.com/raythurnvoid/opus-5-6-blender-benchmark.git
-Set-Location opus-5-6-blender-benchmark
+git clone https://github.com/raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6.git
+Set-Location attempt-to-reproduce-a-video-gen-scene-with-opus-5-6
 $work = "$($PWD.Path)-+personal/+ai/restore-2026-12-26"
 New-Item -ItemType Directory -Path $work -ErrorAction Stop | Out-Null
-gh release download v0.1.0 --repo raythurnvoid/opus-5-6-blender-benchmark --dir $work
+gh release download v0.1.0 --repo raythurnvoid/attempt-to-reproduce-a-video-gen-scene-with-opus-5-6 --dir $work
 Get-Content ./SHA256SUMS | ForEach-Object {
     $expected, $file = $_ -split '  ', 2
     if ((Get-FileHash -LiteralPath "$work/$file" -Algorithm SHA256).Hash -ne $expected) {
